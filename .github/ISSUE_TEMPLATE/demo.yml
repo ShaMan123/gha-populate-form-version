@@ -325,6 +325,7 @@ body:
       label: Using `outputs.tags` from a dry run
       description: Axios npm
       options:
+        - 1.22.0
         - 1.21.1
         - 1.21.0
         - 1.20.0
@@ -334,7 +335,6 @@ body:
         - 1.17.0
         - 1.16.1
         - 1.16.0
-        - 1.15.2
     validations:
       required: false
   - type: dropdown
