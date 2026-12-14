@@ -46,6 +46,7 @@ body:
       label: Github Releases
       description: fabric tags
       options:
+        - v750-beta2
         - v740
         - v731
         - v730
